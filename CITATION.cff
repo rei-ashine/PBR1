@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "PBR1: Structural Modeling and Docking Data"
+abstract: >-
+  Data from an in silico study of PBR1 (NCBI RefSeq NP_014218.2,
+  UniProt P53878), a putative oxidoreductase of Saccharomyces cerevisiae.
+  The structure of PBR1 was modeled using the FKS1 chains of PDB 7YUY and
+  8JZN and the AlphaFold model AF-P53878-F1 as references, and flavin and
+  nicotinamide cofactors were docked into the predicted pockets. The data
+  cover the sequence search and alignment, the structural models and their
+  superposition, the energy minimization and pocket search, the docking
+  runs with their scores, and the interaction analysis.
+authors:
+  - family-names: Ashine
+    given-names: Rei
+version: 1.0.0
+date-released: "2026-11-02"
+license: MIT
+repository-code: "https://github.com/rei-ashine/PBR1"
+url: "https://github.com/rei-ashine/PBR1"
+keywords:
+  - PBR1
+  - Saccharomyces cerevisiae
+  - oxidoreductase
+  - protein structure prediction
+  - homology modeling
+  - molecular docking
+  - flavin cofactor
+  - nicotinamide cofactor

@@ -151,5 +151,9 @@ Confirm that "pbr1" is included in "Available kernels" :
 jupyter kernelspec list
 ```
 
+## Citation
+Citation metadata is in [CITATION.cff](CITATION.cff).
+On GitHub, use "Cite this repository" in the sidebar to get it as APA or BibTeX.
+
 ## License
 This repository is released under the [MIT License](LICENSE).
